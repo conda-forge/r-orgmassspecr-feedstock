@@ -3,7 +3,7 @@
 
 package:
   name: r-orgmassspecr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 66cfd0aff43a0d40048600a4efbb4d214ee684c352f2416a3c8a8c705b9c1b6c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
